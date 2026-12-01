@@ -1,7 +1,9 @@
 lru
 =========
 
-A simple LRU cache implementation that also evicts elements when an specific size threshold is met
+A simple LRU cache implementation that also evicts elements when a specific size threshold is met. Used by [krakend-httpcache](https://github.com/krakend/krakend-httpcache).
+
+[![Go Reference](https://pkg.go.dev/badge/github.com/krakend/lru.svg)](https://pkg.go.dev/github.com/krakend/lru)
 
 ### Usage
 
